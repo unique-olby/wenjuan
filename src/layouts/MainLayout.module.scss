@@ -1,0 +1,27 @@
+.header {
+  height: auto;
+  padding: 0 24px;
+  flex-shrink: 0;
+
+  .left {
+    float: left;
+  }
+  .right {
+    float: right;
+  }
+}
+
+.main {
+  flex: 1;
+  background-color: #f0f2f5;
+  display: flex;
+  flex-direction: column;
+  min-height: 0; // 重要：允许flex子项缩小
+}
+
+.footer {
+  text-align: center;
+  background-color: white;
+  border-top: 1px solid #e8e8e8;
+  flex-shrink: 0;
+}
